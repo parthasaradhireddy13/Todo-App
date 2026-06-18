@@ -1,0 +1,14 @@
+body{
+  margin: 0;
+  background-color: #f4f5fb;
+  font-family: Arial,  sans-serif;
+}
+.app{
+  background-color: white;
+  width: 80%;
+  margin: 30px auto;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+  
+}

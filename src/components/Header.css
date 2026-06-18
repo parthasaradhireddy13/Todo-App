@@ -1,0 +1,28 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.title-row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.header{
+    margin-top: 10px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.title-row h1{
+    font-size: 50px;
+}
+.icon{
+    font-size: 45px;
+}
+.header p{
+    font-size: 22px;
+    color: #666;
+    margin-top: 10px;
+}
